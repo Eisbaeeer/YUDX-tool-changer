@@ -5,6 +5,7 @@
 This modification adds a mounting position for an A3144 Hall effect sensor to the YUDX toolchanger fan mount.
 
 The integrated sensor holder allows a Hall effect sensor in a flat TO-92S package to be installed directly on the fan mount for contactless magnetic detection.
+The magnet on tool should be placed on top of the screw. See picture.
 
 ## Features
 
@@ -17,6 +18,7 @@ The integrated sensor holder allows a Hall effect sensor in a flat TO-92S packag
 ## Preview
 
 ![YUDX toolchanger fan mount with Hall sensor](./HallSensor.png)
+![YUDX toolchanger magnet position](./MagnetMount.png)
 
 ## Files
 
