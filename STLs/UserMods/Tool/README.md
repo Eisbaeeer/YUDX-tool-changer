@@ -22,8 +22,8 @@ The extended neck provides a larger clamping area, helping to hold the cable mor
 | File                                                     | Description                       |
 |----------------------------------------------------------|-----------------------------------|
 | [FilamentCablePart-v01.stl](./FilamentCablePart-v01.stl) | Modified cable holder, version 01 |
-| [Tool_cable_long.webp](./Tool_cable_long.png)           | CAD preview of the modification   |
-| [Toolhead-Toolhead _tool_front v1](./Toolhead-Toolhead _tool_front v1.step)     | CAD STEP file                     |
+| [Tool_cable_long.png](./Tool_cable_long.png)           | CAD preview of the modification   |
+| [Toolhead-Toolhead _tool_front v1](./Toolhead-Toolhead_tool_frontv1.step)     | CAD STEP file                     |
 
 ## Installation
 
