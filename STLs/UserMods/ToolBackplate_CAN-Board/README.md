@@ -17,13 +17,13 @@ This user modification for the YUDX toolchanger introduces an updated FlyTool Li
 
 The integrated mounting position accommodates a chip-type WS2812 RGB LED at the top of the enclosure.
 
-![WS2812 RGB LED mounting position](./LED-RGB.webp)
+![WS2812 RGB LED mounting position](./LED-RGB.png)
 
 ### Hall Sensor – Tool Docking Detection
 
 The integrated Hall sensor mounting position is intended to detect the docked tool using a suitable magnet.
 
-![Hall sensor mounting position](./Hall-sensor.webp)
+![Hall sensor mounting position](./Hall-sensor.png)
 
 ## Files
 
