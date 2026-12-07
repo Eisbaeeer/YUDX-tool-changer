@@ -16,7 +16,7 @@ The integrated sensor holder allows a Hall effect sensor in a flat TO-92S packag
 
 ## Preview
 
-![YUDX toolchanger fan mount with Hall sensor](./HallSensor.webp)
+![YUDX toolchanger fan mount with Hall sensor](./HallSensor.png)
 
 ## Files
 
@@ -24,7 +24,7 @@ The integrated sensor holder allows a Hall effect sensor in a flat TO-92S packag
 |---|---|
 | [Toolchanger_FanMount_HallSensor.stl](./Toolchanger_FanMount_HallSensor.stl) | Modified fan mount, ready for slicing |
 | [Toolchanger_FanMount_HallSensor.step](./Toolchanger_FanMount_HallSensor.step) | CAD model for further modifications |
-| [HallSensor.webp](./HallSensor.webp) | CAD preview of the modification |
+| [HallSensor.png](./HallSensor.png) | CAD preview of the modification |
 
 ## Installation
 
