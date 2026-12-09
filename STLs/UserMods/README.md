@@ -8,20 +8,58 @@ Each modification includes its own documentation, printable STL files and STEP C
 
 ## Available User Mods
 
-| Preview | Modification | Description |
-| --- | --- | --- | --- |
-| [<img src="./Kidbuild/Tool/Tool_cable_long.png" width="240" alt="Extended tool cable holder">](./Kidbuild/Tool/) | **[Extended Tool Cable Holder](./Kidbuild/Tool/)** | Extended cable neck with a larger clamping area for improved cable retention. |
-| [<img src="./Kidbuild/ToolDetector/HallSensor.png" width="240" alt="Hall sensor fan mount">](./Kidbuild/ToolDetector/) | **[Toolchanger Fan Mount with Hall Sensor](./Kidbuild/ToolDetector/)** | Integrated A3144 Hall sensor mount (flat TO-92S package) for contactless magnetic detection. Includes a magnet positioning guide. |
-| [<img src="./Kidbuild/ToolBackplate_CAN-Board/LED-RGB.png" width="240" alt="FlyTool Lite enclosure with RGB LED">](./Kidbuild/ToolBackplate_CAN-Board/) | **[FlyTool Lite Case V02](./Kidbuild/ToolBackplate_CAN-Board/)** | Modified enclosure with Hall sensor mounting for tool docking detection, a chip-type WS2812 RGB status LED and additional ventilation openings. |
-| [<img src="./Kidbuild/Extruder_Voron/Preview.png" width="240" alt="PG7 extruder connector and CAN adapter plate">](./Kidbuild/Extruder_Voron/) | **[PG7 Extruder Connector & Mellow Tool Lite CAN Adapter](./Kidbuild/Extruder_Voron/)** | Modified PG7 cable gland mounting, repositioned mounting holes and a dedicated adapter plate for the Mellow Tool Lite CAN board. |
-| [<img src="./Kidbuild/Dock/Dock_v01.png" width="240" alt="Dock with latch release holes and magnet mount">](./Kidbuild/Dock/) | **[Dock with Latch Release Holes & Magnet Mount](./Kidbuild/Dock/)** | Non-destructive latch removal using 2 mm pins and an integrated Ø 6 mm × 3.2 mm magnet mount for contactless docking detection with the Hall sensor tool mod. |
+<table>
+  <tr>
+    <th>Preview</th>
+    <th>Modification</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><a href="./Kidbuild/Tool/"><img src="./Kidbuild/Tool/Tool_cable_long.png" width="240" alt="Extended tool cable holder"></a></td>
+    <td><strong><a href="./Kidbuild/Tool/">Extended Tool Cable Holder</a></strong></td>
+    <td>Extended cable neck with a larger clamping area for improved cable retention.</td>
+  </tr>
+  <tr>
+    <td><a href="./Kidbuild/ToolDetector/"><img src="./Kidbuild/ToolDetector/HallSensor.png" width="240" alt="Hall sensor fan mount"></a></td>
+    <td><strong><a href="./Kidbuild/ToolDetector/">Toolchanger Fan Mount with Hall Sensor</a></strong></td>
+    <td>Integrated A3144 Hall sensor mount (flat TO-92S package) for contactless magnetic detection. Includes a magnet positioning guide.</td>
+  </tr>
+  <tr>
+    <td><a href="./Kidbuild/ToolBackplate_CAN-Board/"><img src="./Kidbuild/ToolBackplate_CAN-Board/LED-RGB.png" width="240" alt="FlyTool Lite enclosure with RGB LED"></a></td>
+    <td><strong><a href="./Kidbuild/ToolBackplate_CAN-Board/">FlyTool Lite Case V02</a></strong></td>
+    <td>Modified enclosure with Hall sensor mounting for tool docking detection, a chip-type WS2812 RGB status LED and additional ventilation openings.</td>
+  </tr>
+  <tr>
+    <td><a href="./Kidbuild/Extruder_Voron/"><img src="./Kidbuild/Extruder_Voron/Preview.png" width="240" alt="PG7 extruder connector and CAN adapter plate"></a></td>
+    <td><strong><a href="./Kidbuild/Extruder_Voron/">PG7 Extruder Connector &amp; Mellow Tool Lite CAN Adapter</a></strong></td>
+    <td>Modified PG7 cable gland mounting, repositioned mounting holes and a dedicated adapter plate for the Mellow Tool Lite CAN board.</td>
+  </tr>
+  <tr>
+    <td><a href="./Kidbuild/Dock/"><img src="./Kidbuild/Dock/Dock_v01.png" width="240" alt="Dock with latch release holes and magnet mount"></a></td>
+    <td><strong><a href="./Kidbuild/Dock/">Dock with Latch Release Holes &amp; Magnet Mount</a></strong></td>
+    <td>Non-destructive latch removal using 2 mm pins and an integrated Ø 6 mm × 3.2 mm magnet mount for contactless docking detection with the Hall sensor tool mod.</td>
+  </tr>
+</table>
 
 ## Additional Preview Details
 
-| Tool detection – magnet position | FlyTool Lite – docking sensor | Dock – magnet mount and latch release |
-| --- | --- | --- |
-| [<img src="./Kidbuild/ToolDetector/MagnetMount.png" width="340" alt="Tool magnet position">](./Kidbuild/ToolDetector/) | [<img src="./Kidbuild/ToolBackplate_CAN-Board/Hall-sensor.png" width="340" alt="Docking Hall sensor position">](./Kidbuild/ToolBackplate_CAN-Board/) | [<img src="./Kidbuild/Dock/Dock_v01.png" width="340" alt="Dock magnet mount and latch release holes">](./Kidbuild/Dock/) |
-| Magnet positioned on top of the tool screw. | Integrated Hall sensor mounting position for docking detection. | Dock magnet works with the FlyTool Lite Hall sensor to detect docking; 2 mm release holes allow latch removal. |
+<table>
+  <tr>
+    <th>Tool detection – magnet position</th>
+    <th>FlyTool Lite – docking sensor</th>
+    <th>Dock – magnet mount and latch release</th>
+  </tr>
+  <tr>
+    <td><a href="./Kidbuild/ToolDetector/"><img src="./Kidbuild/ToolDetector/MagnetMount.png" width="340" alt="Tool magnet position"></a></td>
+    <td><a href="./Kidbuild/ToolBackplate_CAN-Board/"><img src="./Kidbuild/ToolBackplate_CAN-Board/Hall-sensor.png" width="340" alt="Docking Hall sensor position"></a></td>
+    <td><a href="./Kidbuild/Dock/"><img src="./Kidbuild/Dock/Dock_v01.png" width="340" alt="Dock magnet mount and latch release holes"></a></td>
+  </tr>
+  <tr>
+    <td>Magnet positioned on top of the tool screw.</td>
+    <td>Integrated Hall sensor mounting position for docking detection.</td>
+    <td>Dock magnet works with the FlyTool Lite Hall sensor to detect docking; 2 mm release holes allow latch removal.</td>
+  </tr>
+</table>
 
 ## Files & Installation
 
