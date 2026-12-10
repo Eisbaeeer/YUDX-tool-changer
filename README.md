@@ -38,6 +38,16 @@ Join the Discord: [https://discord.gg/huHw8kzNXp](https://discord.gg/huHw8kzNXp)
 
 See [Assembly Instructions](<./YUDX Assembly Instruction.pdf>) for the full build and installation guide.
 
+## 🛠️ User Mods
+
+Community-developed modifications extend the original YUDX design with additional features, hardware options and improvements. These are unofficial, optional modifications and are not part of the standard YUDX release.
+
+**[Browse the User Mods overview](./STLs/UserMods/)** for available modifications, documentation, previews and downloadable files.
+
+Community contributions are welcome! If you have developed a modification, please consider submitting a pull request with your CAD files, printable models and documentation.
+
+Verify compatibility and functionality before using any community modification.
+
 ## 📦 Bill of Materials
 
 See [BOM.xlsx](<./"YUDX"BOM.xlsx>) for the complete parts list.
@@ -67,5 +77,6 @@ Contributions are welcome, especially:
 - Klipper-compatible tool-change G-code / macros
 - Bug reports and reliability improvements
 - Documentation improvements
+- Community-developed user mods
 
 Feel free to open an issue or pull request.
